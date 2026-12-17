@@ -73,7 +73,9 @@ flowchart TD
 
 ## Testing
 
-The [integration suite](integration_test/) contains eight scenarios, each with a phone and tablet version. They cover account creation and deletion, logout, profile settings, the dashboard, diary, map and news. Four [widget tests](test/widget_test/) use simplified views with fixed data to exercise individual UI components.
+The [integration tests](integration_test/) exercised user flows on Android phones and tablets. The [original test report](docs/MyAir_Design_Document.pdf) (section 6.4) recorded **96% coverage for the diary** and **93% for the pollution map**. Coverage ranged from **69% to 96%** across the screens measured.
+
+Separate [widget tests](test/widget_test/) used fixed data to check how individual components displayed charts, map details and saved cities.
 
 ## Academic project
 
